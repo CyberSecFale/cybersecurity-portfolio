@@ -6,6 +6,11 @@
 
 ---
 
+## 🚀 Current Projects 2026
+
+* **[FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab)** - Active: Phase 4 (Exploitation research for VNC/SMB services).
+  
+
 ## 👋 Welcome
 
 Hi! I’m **Bobby Falero**, a Cybersecurity Analyst and SOC Defender. I’m the founder of **FALE Network Solutions** and currently building **CyberWolf Lab**, a mission-focused cybersecurity lab designed to empower hands-on defenders like myself.
