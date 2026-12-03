@@ -1,115 +1,73 @@
-# 🛡️ Cybersecurity Portfolio – Bobby Falero
+# Technical Portfolio | Bobby Falero
 
-[![GitHub followers](https://img.shields.io/github/followers/CyberSecFale?style=social)](https://github.com/CyberSecFale)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn--blue?style=social&logo=linkedin)](https://www.linkedin.com/in/bobbyfalero)
-[![GitHub Stars](https://img.shields.io/github/stars/CyberSecFale?style=social)](https://github.com/CyberSecFale)
+**IT Support · Systems Administration Practice · Cybersecurity**
 
----
+Owner of FALE Network Solutions. This portfolio brings together practical infrastructure projects and structured training exercises, with an emphasis on troubleshooting, evidence, and clear documentation.
 
-## 🚀 Current Projects 2026
+[GitHub profile](https://github.com/CyberSecFale) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero) · [FALE Network Solutions](https://falenetwork.com)
 
-* **[Operation Lenny — Migration and Recovery](https://github.com/CyberSecFale/Lenny-AI-Workstation)** — Linux home lab migration, Docker service recovery, local GPU inference checks, and SSH access-policy troubleshooting. Core services restored; isolated backup restoration testing remains pending.
-
-* **[FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab)** - Active: Phase 4 (Exploitation research for VNC/SMB services).
-  
-
-## 👋 Welcome
-
-Hi! I’m **Bobby Falero**, a Cybersecurity Analyst and SOC Defender. I’m the founder of **FALE Network Solutions** and currently building **CyberWolf Lab**, a mission-focused cybersecurity lab designed to empower hands-on defenders like myself.
-
-This portfolio showcases my real-world cybersecurity projects, including threat detection, log analysis, incident response simulations, Linux-based investigations, and SQL filtering. These were completed while earning industry certifications from Google, Coursera, and LinkedIn Learning.
+*Updated December 3, 2026 · Recorded project times use America/Chicago.*
 
 ---
 
-## 🧭 Quick Navigation
+## Featured infrastructure projects
 
-- [👨‍💻 About Me](#-about-me)
-- 🧪 [Projects](https://github.com/CyberSecFale/cybersecurity-portfolio/tree/main/projects)
-- [📜 Certifications](#-certifications)
-- 📄 [Download Résumé PDF](https://github.com/CyberSecFale/resume.md/raw/main/Resume05212025321am.pdf)
-- [📬 Contact](#-contact)
+| Project | Scope | Dates and status |
+|---|---|---|
+| **[Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation)** | Workstation transition, network integration, Docker recovery, local AI validation, and SSH troubleshooting | **Nov. 24–Dec. 2, 2026 · six workdays**. Core recovery milestone Dec. 2; restore testing pending |
+| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab simulations, service investigation, and automation | See the repository for its project records |
 
----
+### Operation Lenny | Start here
 
-## 🔍 About Me
+The project began at my previous workspace on November 24 and progressed incrementally through preparation, shutdown, relocation, and home deployment. December 2 records the recovery milestone within the six-workday transition.
 
-- 🧠 **Role**: Cybersecurity Analyst & Threat Defender  
-- 🛠️ **Focus**: SOC operations, threat detection, Blue Team techniques  
-- 🚀 **Founder**: FALE Network Solutions  
-- 🧪 **Lab**: Building CyberWolf Fortress – Blue Team home command center  
-- 🌎 **LinkedIn**: [@bobbyfalero](https://www.linkedin.com/in/bobbyfalero)
+- [Technical case study](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-operation-lenny.md): investigation, decisions, results, and limitations.
+- [Project timeline](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/operation-lenny-timeline.md): dates, recorded Central times, and follow-up work.
 
-> “Cybersecurity should be understandable, teachable, and ethical. I build systems that reflect those values.”
+## Cybersecurity training portfolio
 
----
+These exercises document learning and simulated scenarios. They are presented separately from the practical infrastructure work above.
 
-## 📂 Featured Projects
+| Project | Subject |
+|---|---|
+| [Security audit](projects/security-audit.md) | Review and remediation planning for a simulated business |
+| [Network analysis](projects/network-analysis.md) | Network structure, threats, and defensive considerations |
+| [Linux file permissions](projects/linux-permission.md) | Permission inspection and access restrictions |
+| [SQL security filters](projects/sql-filters.md) | Filtering records for security analysis |
+| [Vulnerability assessment](projects/vulnerability-assessment.md) | Risk assessment for a fictional business |
+| [Incident handler's journal](projects/incident-journal.md) | Incident-response exercises and investigation notes |
+| [Professional statement](projects/professional-statement.md) | Earlier professional-development statement |
 
-These hands-on projects reflect real SOC-level skills used in entry-level analyst roles.
+[Browse all project files](projects/)
 
-| 📁 **Project**                                                      | 📄 **Summary**                                                                                     |
-|---------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| 🔐 [Security Audit](projects/security-audit.md)                     | Performed a vulnerability review and remediation plan for a simulated small business.               |
-| 🧭 [Network Structure & Security Analysis](projects/network-analysis.md) | Mapped LAN architecture, identified threat surfaces, and improved segmentation.                |
-| 📁 [Linux File Permissions](projects/linux-permission.md)            | Used `chmod`, `ls`, and `chown` to investigate and restrict improper access.                       |
-| 🧮 [SQL Security Filters](projects/sql-filters.md)                   | Applied SQL queries to isolate risky login patterns and account abuse scenarios.                    |
-| 🧪 [Vulnerability Assessment](projects/vulnerability-assessment.md)  | Evaluated risk profile and weaknesses for a fictional business environment.                         |
-| 🎣 [Incident Handler’s Journal](projects/incident-journal.md)        | Tracked a simulated phishing attack using real IR journaling techniques.                            |
-| 📄 [Professional Statement](projects/professional-statement.md)      | Built with GitHub styling to reflect professionalism and personal vision.                           |
+Original exercise records are retained in their existing files. This index does not assign new completion dates to older work.
 
-✅ [View the full project folder »](https://github.com/CyberSecFale/cybersecurity-portfolio/tree/main/projects)
+## Skills demonstrated
 
----
+| Area | Examples |
+|---|---|
+| Systems support | Linux and Windows diagnostics, service checks, hardware verification |
+| Networking | DHCP, Ethernet negotiation, routing checks, packet capture |
+| Security practice | Permissions, access-policy analysis, incident documentation |
+| Applications | Docker service recovery, Open WebUI, LM Studio |
+| Data and documentation | SQL filtering, technical records, backup procedures |
 
-## 📜 Certifications
+## Education and training
 
-Over **20+ certifications** in cybersecurity tools, GRC, Linux, networking, and SOC workflows.
+- **Google Cybersecurity Certificate:** completed.
+- **CompTIA A+ Core 1:** passed February 6, 2026; Core 2 remains in progress. Full A+ certification is not yet complete.
+- **Continuing studies:** Network+ and Security+.
 
-> ✅ Full visual collection:  
-> 🔗 [Cybersecurity-Certifications GitHub Repo ›](https://github.com/CyberSecFale/Cybersecurity-Certifications)
+[View certificates and course-completion records](https://github.com/CyberSecFale/Cybersecurity-Certifications)
 
-🏆 Highlights:
-- Google Cybersecurity Certificate (8 Courses)
-- Coursera (Google, Packt)
-- LinkedIn Learning (Network+, GRC, SIEM, AI for Cybersecurity, Web Security)
+## Professional contact
 
----
+I am pursuing IT support, desktop support, and NOC opportunities. I bring customer-service and business experience alongside hands-on technical practice.
 
-## 📄 Résumé
+[LinkedIn — Bobby Falero](https://www.linkedin.com/in/bobbyfalero) · [FALE Network Solutions](https://falenetwork.com)
 
-- 🔹 Includes SOC Analyst-ready skills  
-- 🔹 Clean formatting with Markdown and PDF export  
-- 🔹 Updated regularly to match live learning progress
+For a current résumé, please contact me through LinkedIn.
 
-📄 [Download Résumé PDF](https://github.com/CyberSecFale/resume.md/raw/main/Resume05212025321am.pdf)
+## How I document work
 
----
-
-## 💡 Skills Summary
-
-| Domain | Examples |
-|--------|----------|
-| **SOC Operations** | SIEM, Log Review, Incident Journaling, GRC |
-| **Network Defense** | TCP/IP, Routing, Firewalls, VLANs |
-| **Secure Coding** | Web Security, WordPress CMS, SSL/TLS |
-| **Linux Admin** | Bash, Permissions, File Recovery |
-| **SQL & Filtering** | Pattern matching, anomaly isolation |
-| **Business Focus** | Small business security consulting, audit documentation |
-
----
-
-## 📬 Contact
-
-Let’s connect:
-
-- 🌐 [FALE Network Solutions](https://falenetwork.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
-- 📧 Email: fale@falenetwork.com
-
----
-
-> _"Study while others are sleeping. Work while others are loafing. Prepare while others are playing. Dream while others are wishing."_  
-> — **William Arthur Ward**
-
-Contact
-Feel free to reach out to me on LinkedIn or via email at bobby.falero@gmail.com.
+Each case study identifies the problem, the investigation, the observed outcome, and remaining work. Milestone dates and approximate message times are labeled; they are not presented as a complete timesheet. New public case studies exclude private credentials, network configurations, and client materials.
