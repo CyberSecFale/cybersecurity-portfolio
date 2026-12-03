@@ -1,12 +1,14 @@
 # 🛡️ Cybersecurity Portfolio – Bobby Falero
 
 [![GitHub followers](https://img.shields.io/github/followers/CyberSecFale?style=social)](https://github.com/CyberSecFale)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn--blue?style=social&logo=linkedin)](https://www.linkedin.com/in/c21bobbyfalero/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn--blue?style=social&logo=linkedin)](https://www.linkedin.com/in/bobbyfalero)
 [![GitHub Stars](https://img.shields.io/github/stars/CyberSecFale?style=social)](https://github.com/CyberSecFale)
 
 ---
 
 ## 🚀 Current Projects 2026
+
+* **[Operation Lenny — Migration and Recovery](https://github.com/CyberSecFale/Lenny-AI-Workstation)** — Linux home lab migration, Docker service recovery, local GPU inference checks, and SSH access-policy troubleshooting. Core services restored; isolated backup restoration testing remains pending.
 
 * **[FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab)** - Active: Phase 4 (Exploitation research for VNC/SMB services).
   
@@ -35,7 +37,7 @@ This portfolio showcases my real-world cybersecurity projects, including threat 
 - 🛠️ **Focus**: SOC operations, threat detection, Blue Team techniques  
 - 🚀 **Founder**: FALE Network Solutions  
 - 🧪 **Lab**: Building CyberWolf Fortress – Blue Team home command center  
-- 🌎 **LinkedIn**: [@c21bobbyfalero](https://www.linkedin.com/in/c21bobbyfalero)
+- 🌎 **LinkedIn**: [@bobbyfalero](https://www.linkedin.com/in/bobbyfalero)
 
 > “Cybersecurity should be understandable, teachable, and ethical. I build systems that reflect those values.”
 
@@ -101,7 +103,7 @@ Over **20+ certifications** in cybersecurity tools, GRC, Linux, networking, and 
 Let’s connect:
 
 - 🌐 [FALE Network Solutions](https://falenetwork.com)
-- 💼 [LinkedIn](https://www.linkedin.com/in/c21bobbyfalero)
+- 💼 [LinkedIn](https://www.linkedin.com/in/bobbyfalero)
 - 📧 Email: fale@falenetwork.com
 
 ---
