@@ -6,7 +6,7 @@ Owner of FALE Network Solutions. This portfolio brings together practical infras
 
 [GitHub profile](https://github.com/CyberSecFale) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero) · [FALE Network Solutions](https://falenetwork.com)
 
-*Updated December 3, 2026 · Recorded project times use America/Chicago.*
+*Updated December 4, 2026 · Recorded project times use America/Chicago.*
 
 ---
 
@@ -15,7 +15,7 @@ Owner of FALE Network Solutions. This portfolio brings together practical infras
 | Project | Scope | Dates and status |
 |---|---|---|
 | **[Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation)** | Workstation transition, network integration, Docker recovery, local AI validation, and SSH troubleshooting | **Nov. 24–Dec. 2, 2026 · six workdays**. Core recovery milestone Dec. 2; restore testing pending |
-| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab simulations, service investigation, and automation | See the repository for its project records |
+| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, portable administration, simulations and automation | Dec. 3–4 layout and Chromebook assessment documented; remote access and monitoring pending |
 
 ### Operation Lenny | Start here
 
@@ -23,6 +23,14 @@ The project began at my previous workspace on November 24 and progressed increme
 
 - [Technical case study](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-operation-lenny.md): investigation, decisions, results, and limitations.
 - [Project timeline](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/operation-lenny-timeline.md): dates, recorded Central times, and follow-up work.
+
+### Additional infrastructure records
+
+| Record | Technical focus | Evidence boundary |
+|---|---|---|
+| [Flint 2 network integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md) | Ethernet negotiation, DHCP, layered troubleshooting, SSH access policy | Link rates and local service response observed; throughput and recovery validation pending |
+| [Home lab deployment and portable administration](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md) | Workstation roles, Debian virtual environment, Git and OpenSSH | Inventory and Git installation verified; remote access and server display unresolved |
+| [Centralized hardware monitoring design](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md) | Proposed Zabbix monitoring, secure telemetry and alert acceptance testing | Design only; installation and sensor validation pending |
 
 ## Cybersecurity training portfolio
 
@@ -62,7 +70,7 @@ Original exercise records are retained in their existing files. This index does 
 
 ## Professional contact
 
-I am pursuing IT support, desktop support, and NOC opportunities. I bring customer-service and business experience alongside hands-on technical practice.
+I am pursuing IT infrastructure, systems administration, technical support, NOC, and cybersecurity opportunities. I bring customer-service and business experience alongside hands-on technical practice.
 
 [LinkedIn — Bobby Falero](https://www.linkedin.com/in/bobbyfalero) · [FALE Network Solutions](https://falenetwork.com)
 
