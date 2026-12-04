@@ -15,7 +15,7 @@ Owner of FALE Network Solutions. This portfolio brings together practical infras
 | Project | Scope | Dates and status |
 |---|---|---|
 | **[Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation)** | Workstation transition, network integration, Docker recovery, local AI validation, and SSH troubleshooting | **Nov. 24–Dec. 2, 2026 · six workdays**. Core recovery milestone Dec. 2; restore testing pending |
-| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, portable administration, simulations and automation | Dec. 3–4 layout documented; AOC console and Chromebook-to-Beelink LAN SSH verified Dec. 4; monitoring and offsite access pending |
+| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, portable administration, simulations and automation | Dec. 3–4 layout and LAN administration documented; Zabbix, CPU temperature and initial NVMe health collection verified Dec. 4; additional hosts, notifications and offsite access pending |
 
 ### Operation Lenny | Start here
 
@@ -31,7 +31,8 @@ The project began at my previous workspace on November 24 and progressed increme
 | [Flint 2 network integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md) | Ethernet negotiation, DHCP, layered troubleshooting, SSH access policy | Link rates and local service response observed; throughput and recovery validation pending |
 | [Home lab deployment and portable administration](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md) | Workstation roles, Debian virtual environment, Git and OpenSSH | Inventory, Git installation, AOC local console and authenticated LAN SSH verified; offsite access pending |
 | [Beelink display and Chromebook SSH recovery](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-beelink-display-ssh-recovery.md) | Display isolation, Linux service checks, Wi-Fi network selection and SSH diagnostics | Local display and LAN SSH verified; original display cause and restart persistence unconfirmed |
-| [Centralized hardware monitoring design](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md) | Proposed Zabbix monitoring, secure telemetry and alert acceptance testing | Design only; installation and sensor validation pending |
+| [Zabbix deployment and Beelink monitoring](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-zabbix-beelink-monitoring.md) | PostgreSQL-backed Zabbix, Nginx/PHP-FPM, sensor validation and scoped SMART permissions | CPU temperature and initial NVMe health data verified; GPU item, SSD frontend temperature confirmation and notification testing pending |
+| [Centralized monitoring roadmap](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md) | Rollout, secure telemetry and acceptance criteria | First host operational; additional hosts, access hardening and alert delivery remain in progress |
 
 ## Cybersecurity training portfolio
 
@@ -55,9 +56,9 @@ Original exercise records are retained in their existing files. This index does 
 
 | Area | Examples |
 |---|---|
-| Systems support | Linux and Windows diagnostics, service checks, hardware verification |
+| Systems support | Linux and Windows diagnostics, service checks, hardware verification, Zabbix deployment |
 | Networking | DHCP, Ethernet negotiation, routing checks, packet capture |
-| Security practice | Permissions, access-policy analysis, incident documentation |
+| Security practice | Permissions, scoped SMART command access, access-policy analysis, incident documentation |
 | Applications | Docker service recovery, Open WebUI, LM Studio |
 | Data and documentation | SQL filtering, technical records, backup procedures |
 
