@@ -15,7 +15,7 @@ Owner of FALE Network Solutions. This portfolio brings together practical infras
 | Project | Scope | Dates and status |
 |---|---|---|
 | **[Operation Lenny](https://github.com/CyberSecFale/Lenny-AI-Workstation)** | Workstation transition, network integration, Docker recovery, local AI validation, and SSH troubleshooting | **Nov. 24–Dec. 2, 2026 · six workdays**. Core recovery milestone Dec. 2; restore testing pending |
-| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, portable administration, simulations and automation | Dec. 3–4 layout and Chromebook assessment documented; remote access and monitoring pending |
+| [FALE Home Unified Lab](https://github.com/CyberSecFale/FALE-Home_Unified_Lab) | Lab infrastructure, portable administration, simulations and automation | Dec. 3–4 layout documented; AOC console and Chromebook-to-Beelink LAN SSH verified Dec. 4; monitoring and offsite access pending |
 
 ### Operation Lenny | Start here
 
@@ -29,7 +29,8 @@ The project began at my previous workspace on November 24 and progressed increme
 | Record | Technical focus | Evidence boundary |
 |---|---|---|
 | [Flint 2 network integration](https://github.com/CyberSecFale/Lenny-AI-Workstation/blob/main/docs/case-studies/2026-12-02-flint2-network-integration.md) | Ethernet negotiation, DHCP, layered troubleshooting, SSH access policy | Link rates and local service response observed; throughput and recovery validation pending |
-| [Home lab deployment and portable administration](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md) | Workstation roles, Debian virtual environment, Git and OpenSSH | Inventory and Git installation verified; remote access and server display unresolved |
+| [Home lab deployment and portable administration](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-home-lab-deployment.md) | Workstation roles, Debian virtual environment, Git and OpenSSH | Inventory, Git installation, AOC local console and authenticated LAN SSH verified; offsite access pending |
+| [Beelink display and Chromebook SSH recovery](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/case-studies/2026-12-04-beelink-display-ssh-recovery.md) | Display isolation, Linux service checks, Wi-Fi network selection and SSH diagnostics | Local display and LAN SSH verified; original display cause and restart persistence unconfirmed |
 | [Centralized hardware monitoring design](https://github.com/CyberSecFale/FALE-Home_Unified_Lab/blob/main/docs/plans/centralized-hardware-monitoring.md) | Proposed Zabbix monitoring, secure telemetry and alert acceptance testing | Design only; installation and sensor validation pending |
 
 ## Cybersecurity training portfolio
