@@ -1,0 +1,13 @@
+# FNS Daily Tech Rundown
+
+Approachable, practical industry-intelligence briefings from **FALE Network Solutions**.
+
+Each edition separates verified reporting from FNS analysis, proposed experiments and confirmed project work. Source links appear with every story so readers can review the original material.
+
+## 2026
+
+- [December 7, 2026](2026/2026-12-07.md)
+
+---
+
+Prepared with **AI-JAKK (AI-assisted)**.
