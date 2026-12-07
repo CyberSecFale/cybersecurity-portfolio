@@ -6,6 +6,10 @@ Owner of FALE Network Solutions. This portfolio brings together practical infras
 
 [GitHub profile](https://github.com/CyberSecFale) · [LinkedIn](https://www.linkedin.com/in/bobbyfalero) · [FALE Network Solutions](https://falenetwork.com)
 
+## Daily industry intelligence
+
+- [FNS Daily Tech Rundown](fns-daily-tech-rundown/README.md) — verified technology, cybersecurity, infrastructure and AI developments with practical FNS context.
+
 *Updated December 5, 2026 (America/Chicago). Earlier project records retain their stated time zones.*
 
 ---
