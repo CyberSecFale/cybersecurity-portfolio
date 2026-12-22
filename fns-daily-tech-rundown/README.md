@@ -6,6 +6,7 @@ Each edition separates verified reporting from FNS analysis, proposed experiment
 
 ## 2026
 
+- [December 22, 2026](2026/2026-12-22.md)
 - [December 21, 2026](2026/2026-12-21.md)
 - [December 20, 2026](2026/2026-12-20.md)
 - [December 19, 2026](2026/2026-12-19.md)
