@@ -4,6 +4,10 @@ Approachable, practical industry-intelligence briefings from **FALE Network Solu
 
 Each edition separates verified reporting from FNS analysis, proposed experiments and confirmed project work. Source links appear with every story so readers can review the original material.
 
+## 2027
+
+- [January 1, 2027](2027/2027-01-01.md)
+
 ## 2026
 
 - [December 31, 2026](2026/2026-12-31.md)
